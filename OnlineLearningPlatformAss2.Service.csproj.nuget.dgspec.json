@@ -1,0 +1,281 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\project-1\\Online-Learning-Platform-Ass2\\OnlineLearningPlatformAss2.Service\\OnlineLearningPlatformAss2.Service.csproj": {}
+  },
+  "projects": {
+    "D:\\project-1\\Online-Learning-Platform-Ass2\\OnlineLearningPlatformAss2.Data\\OnlineLearningPlatformAss2.Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\project-1\\Online-Learning-Platform-Ass2\\OnlineLearningPlatformAss2.Data\\OnlineLearningPlatformAss2.Data.csproj",
+        "projectName": "OnlineLearningPlatformAss2.Data",
+        "projectPath": "D:\\project-1\\Online-Learning-Platform-Ass2\\OnlineLearningPlatformAss2.Data\\OnlineLearningPlatformAss2.Data.csproj",
+        "packagesPath": "C:\\Users\\Dell\\.nuget\\packages\\",
+        "outputPath": "D:\\project-1\\Online-Learning-Platform-Ass2\\OnlineLearningPlatformAss2.Data\\obj\\",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "configFilePaths": [
+          "C:\\Users\\Dell\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.0, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "target": "Package",
+              "version": "[9.0.0, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[9.0.0, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "target": "Package",
+              "version": "[9.0.0, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[9.0.0, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.Extensions.Configuration.Json": {
+              "target": "Package",
+              "version": "[9.0.0, )",
+              "versionCentrallyManaged": true
+            }
+          },
+          "centralPackageVersions": {
+            "AutoMapper": "13.0.1",
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": "12.0.1",
+            "BCrypt.Net-Next": "4.0.3",
+            "coverlet.collector": "6.0.2",
+            "FluentAssertions": "8.8.0",
+            "FluentValidation": "11.10.0",
+            "FluentValidation.AspNetCore": "11.3.0",
+            "Microsoft.AspNetCore.Authentication.Cookies": "2.2.0",
+            "Microsoft.AspNetCore.Authentication.JwtBearer": "9.0.0",
+            "Microsoft.AspNetCore.Identity": "2.2.0",
+            "Microsoft.AspNetCore.Mvc": "2.2.0",
+            "Microsoft.AspNetCore.Mvc.Testing": "9.0.1",
+            "Microsoft.AspNetCore.SignalR": "1.1.0",
+            "Microsoft.AspNetCore.SignalR.Core": "1.1.0",
+            "Microsoft.EntityFrameworkCore": "9.0.0",
+            "Microsoft.EntityFrameworkCore.Design": "9.0.0",
+            "Microsoft.EntityFrameworkCore.InMemory": "9.0.0",
+            "Microsoft.EntityFrameworkCore.SqlServer": "9.0.0",
+            "Microsoft.EntityFrameworkCore.Tools": "9.0.0",
+            "Microsoft.Extensions.Configuration": "9.0.0",
+            "Microsoft.Extensions.Configuration.Json": "9.0.0",
+            "Microsoft.Extensions.Hosting.Abstractions": "9.0.0",
+            "Microsoft.Extensions.Logging": "9.0.0",
+            "Microsoft.NET.Test.Sdk": "17.12.0",
+            "Moq": "4.20.72",
+            "Serilog": "4.3.0",
+            "Serilog.AspNetCore": "10.0.0",
+            "Serilog.Enrichers.Environment": "2.3.0",
+            "xunit": "2.9.2",
+            "xunit.runner.visualstudio": "2.8.2"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.15, 9.0.15]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.15, 9.0.15]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[9.0.15, 9.0.15]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\project-1\\Online-Learning-Platform-Ass2\\OnlineLearningPlatformAss2.Service\\OnlineLearningPlatformAss2.Service.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\project-1\\Online-Learning-Platform-Ass2\\OnlineLearningPlatformAss2.Service\\OnlineLearningPlatformAss2.Service.csproj",
+        "projectName": "OnlineLearningPlatformAss2.Service",
+        "projectPath": "D:\\project-1\\Online-Learning-Platform-Ass2\\OnlineLearningPlatformAss2.Service\\OnlineLearningPlatformAss2.Service.csproj",
+        "packagesPath": "C:\\Users\\Dell\\.nuget\\packages\\",
+        "outputPath": "D:\\project-1\\Online-Learning-Platform-Ass2\\OnlineLearningPlatformAss2.Service\\obj\\",
+        "projectStyle": "PackageReference",
+        "centralPackageVersionsManagementEnabled": true,
+        "configFilePaths": [
+          "C:\\Users\\Dell\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "D:\\project-1\\Online-Learning-Platform-Ass2\\OnlineLearningPlatformAss2.Data\\OnlineLearningPlatformAss2.Data.csproj": {
+                "projectPath": "D:\\project-1\\Online-Learning-Platform-Ass2\\OnlineLearningPlatformAss2.Data\\OnlineLearningPlatformAss2.Data.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )",
+              "versionCentrallyManaged": true
+            },
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.10.0, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.AspNetCore.SignalR.Core": {
+              "target": "Package",
+              "version": "[1.1.0, )",
+              "versionCentrallyManaged": true
+            },
+            "Microsoft.Extensions.Hosting.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.0, )",
+              "versionCentrallyManaged": true
+            }
+          },
+          "centralPackageVersions": {
+            "AutoMapper": "13.0.1",
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": "12.0.1",
+            "BCrypt.Net-Next": "4.0.3",
+            "coverlet.collector": "6.0.2",
+            "FluentAssertions": "8.8.0",
+            "FluentValidation": "11.10.0",
+            "FluentValidation.AspNetCore": "11.3.0",
+            "Microsoft.AspNetCore.Authentication.Cookies": "2.2.0",
+            "Microsoft.AspNetCore.Authentication.JwtBearer": "9.0.0",
+            "Microsoft.AspNetCore.Identity": "2.2.0",
+            "Microsoft.AspNetCore.Mvc": "2.2.0",
+            "Microsoft.AspNetCore.Mvc.Testing": "9.0.1",
+            "Microsoft.AspNetCore.SignalR": "1.1.0",
+            "Microsoft.AspNetCore.SignalR.Core": "1.1.0",
+            "Microsoft.EntityFrameworkCore": "9.0.0",
+            "Microsoft.EntityFrameworkCore.Design": "9.0.0",
+            "Microsoft.EntityFrameworkCore.InMemory": "9.0.0",
+            "Microsoft.EntityFrameworkCore.SqlServer": "9.0.0",
+            "Microsoft.EntityFrameworkCore.Tools": "9.0.0",
+            "Microsoft.Extensions.Configuration": "9.0.0",
+            "Microsoft.Extensions.Configuration.Json": "9.0.0",
+            "Microsoft.Extensions.Hosting.Abstractions": "9.0.0",
+            "Microsoft.Extensions.Logging": "9.0.0",
+            "Microsoft.NET.Test.Sdk": "17.12.0",
+            "Moq": "4.20.72",
+            "Serilog": "4.3.0",
+            "Serilog.AspNetCore": "10.0.0",
+            "Serilog.Enrichers.Environment": "2.3.0",
+            "xunit": "2.9.2",
+            "xunit.runner.visualstudio": "2.8.2"
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.15, 9.0.15]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.15, 9.0.15]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[9.0.15, 9.0.15]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
